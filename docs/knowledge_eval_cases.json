@@ -1,0 +1,202 @@
+[
+  {
+    "case_id": "KB-001",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-002",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-003",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-004",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-005",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-006",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-007",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-008",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-009",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-010",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-011",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-012",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-013",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-014",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-015",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-016",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-017",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-018",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-019",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  },
+  {
+    "case_id": "KB-020",
+    "input": "ADD TEST INPUT",
+    "expected": "ADD EXPECTED RESULT",
+    "actual": "",
+    "passed": "",
+    "latency_ms": "",
+    "cost": "",
+    "failure_reason": ""
+  }
+]

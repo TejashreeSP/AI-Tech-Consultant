@@ -1,0 +1,3 @@
+ROLE-PLAY TEMPLATE — this should follow Meeting A. Replace with your own recorded/consented transcript.
+Client: We still need category filters, but remove price filters for now. Add a brand filter and move the target date earlier.
+Consultant: The brand filter is a new requirement. We need to assess the revised date and estimate before confirming.

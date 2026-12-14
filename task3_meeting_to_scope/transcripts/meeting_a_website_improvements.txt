@@ -1,0 +1,4 @@
+ROLE-PLAY TEMPLATE — replace with your own recorded/consented transcript.
+Client: Our website search is difficult to use. We want customers to filter products by category and price. The mobile experience also needs improvement.
+Consultant: Which filters are essential? What mobile devices should we support? Do you have examples of the current problem?
+Client: Category and price are essential. We will share screenshots and sample products. We need to confirm the target date.

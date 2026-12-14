@@ -1,0 +1,4 @@
+ROLE-PLAY TEMPLATE — replace with your own recorded/consented transcript.
+Client: We want to simplify checkout, send order notifications, and connect a payment provider.
+Consultant: Which provider do you use? Are there existing integrations? What notifications are required?
+Client: We are still confirming the provider and need email notifications for successful orders.

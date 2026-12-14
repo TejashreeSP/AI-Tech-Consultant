@@ -1,0 +1,16 @@
+# Completion checklist
+- [ ] Check crawl policies and start with a small crawl.
+- [ ] Add per-page checkpoints, incremental updates and deletion handling.
+- [ ] Add screenshot understanding and preserve image/article relationships.
+- [ ] Add daily scheduling and interrupted-run tests.
+- [ ] Test grounded answers, citations and abstention.
+- [ ] Create at least 50 realistic emails with expected labels and behavior.
+- [ ] Test inbox review, edits, rejection and feedback.
+- [ ] Implement and safely test the 20-consecutive-unchanged-draft eligibility rule.
+- [ ] Record three role-play transcripts, including a follow-up.
+- [ ] Test scope additions, modifications, removals and out-of-scope flags.
+- [ ] Run at least 20 evaluation cases per task and compare models.
+- [ ] Measure real quality, latency, cost and failures.
+- [ ] Complete DESIGN.md, EVALS.md and AI_LOG.md honestly.
+- [ ] Demo all tasks and one failure.
+- [ ] Check secrets and personal data before pushing to GitHub.
